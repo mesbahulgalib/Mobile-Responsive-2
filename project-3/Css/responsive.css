@@ -1,0 +1,186 @@
+
+
+@media (max-width: 768px) {
+
+    /* Navbar */
+    .nav_wrapper {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 15px 10px;
+    }
+
+    ul.nav_menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
+        padding-left: 0;
+        font-size: 17px;
+    }
+
+    .CTA_button {
+        font-size: 15px;
+        padding: 8px 12px;
+        text-align: center;
+    }
+
+    /* Hero Image */
+    .main_image {
+        justify-content: center;
+    }
+
+    .main_image > img {
+        width: 100%;
+        height: auto;
+        padding-top: 15px;
+    }
+
+    /* Stats */
+    .project_wrapper {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding-left: 0;
+        text-align: center;
+    }
+
+    /* Achievements */
+    .Achievements_wrapper {
+        padding-left: 1rem;
+        padding-top: 40px;
+        font-size: 20px;
+        justify-content: center;
+    }
+
+    /* Feature Cards */
+    .wrapper {
+        flex-direction: column;
+        align-items: center;
+        padding: 1.5rem 0;
+        gap: 25px;
+    }
+
+    .feature_card {
+        width: 100%;
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .feature_card .feature_icon {
+        margin: 0 auto 10px;
+    }
+
+    .feature_card .content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .feature_card .content h2 {
+        text-align: center;
+    }
+
+    .feature_card .content span {
+        text-align: center;
+        max-width: 320px;
+    }
+
+    /* Hero Section 2 */
+    .hero_section2 .wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .\32 nd_img > img {
+        width: 100%;
+        height: auto;
+    }
+
+    .fram_title {
+        padding-top: 20px;
+        padding-left: 0;
+        padding-right: 0;
+        font-size: 18px;
+    }
+
+ 
+    .vision_section .wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .image2 > img {
+        width: 100%;
+        height: auto;
+    }
+
+    .title {
+        grid-template-columns: 40px 1fr;
+        gap: 10px;
+    }
+
+    
+    .review_wrapper {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .review_title {
+        padding: 30px 15px;
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .image {
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    .image > img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Newsletter */
+    .newsletter .wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .newsletter_text {
+        text-align: center;
+        padding-bottom: 2rem;
+    }
+
+    .input_group {
+        width: 95%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+    }
+
+    .input_group button {
+        width: 100%;
+        padding: 10px;
+    }
+
+    /* Footer */
+    .footer_wrapper {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1.5rem;
+    }
+
+    .footer_col {
+        width: 100%;
+        padding-bottom: 1rem;
+    }
+
+    ul.social_list {
+        justify-content: center;
+    }
+}
